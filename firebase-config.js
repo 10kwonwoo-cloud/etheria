@@ -10,4 +10,4 @@ window.firebaseConfig = {
 
 // 개발자 계정을 쓸 사람의 사용자 UID (선택)
 // 게임에 한 번 로그인한 뒤, 콘솔 Authentication → 사용자 목록에서 복사해 따옴표 안에 넣으세요.
-window.ownerUid = "";
+window.ownerUid = "kxLkQmPL5vNpZwd3BtVM8SJZET53";
